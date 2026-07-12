@@ -1,0 +1,4 @@
+#aqui empezamos a aprender github
+# el primer paso es crear el repositorio
+## el segundo es clonar el repositorio a local
+### el tercero es crear archivos y despues crear commits (confirmacion) y guardarlo
