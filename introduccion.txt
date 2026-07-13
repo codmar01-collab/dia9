@@ -1,0 +1,3 @@
+# primero aprendamos a usar git
+## hay que crear un repositorio en git nuevo
+### clonamos en local y luego creamos archivos y subirlo al repositorio con git
